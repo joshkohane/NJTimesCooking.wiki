@@ -1,5 +1,5 @@
-Welcome to the NYTimesCooking wiki!
+Welcome to the NJTimes Cooking wiki!
 
-# NYTimesCooking Design Documents
+# NJTimes Cooking Design Documents
 
-* [MVP List](https://github.com/joshkohane/NYTimesCooking/wiki/MVP-List)
+* [MVP List](https://github.com/joshkohane/NJTimesCooking/wiki/MVP-List)
