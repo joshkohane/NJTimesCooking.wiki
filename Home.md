@@ -2,4 +2,4 @@ Welcome to the NYTimesCooking wiki!
 
 # NYTimesCooking Design Documents
 
-(https://www.google.com "MVP List")
+[MVP List](https://github.com/joshkohane/NYTimesCooking/wiki/MVP-List)
