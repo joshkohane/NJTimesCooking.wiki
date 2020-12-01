@@ -1,3 +1,5 @@
+NJTimes Cooking, a NYTimes Cooking clone, is a New Jersey themed recipe application that allows users to view, save, and upload recipes that can be viewed by other users.
+
 ### 1. Hosting on Heroku (12/07/2020)
 ### 2. New account creation, login, and guest/demo login (12/07/2020, 2 days)
 * Users can sign up, sign in, log out
