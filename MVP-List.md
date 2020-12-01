@@ -17,5 +17,5 @@
 ### 7. Production README (12/18/2020, 0.5 days)
 
 ### Bonus:
-* Tags
 * Upload Recipes
+* Tags
