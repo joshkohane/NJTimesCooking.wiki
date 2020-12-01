@@ -9,13 +9,14 @@
 ### 4. Search (12/11/2020, 2 days)
 * Users can search for different recipes
 * Matching searches appear in a drop down and on a search page
-### 5. Recipe Box (12/14/2020, 1 day)
+### 5. Recipe Box (12/14/2020, 2 days)
 * Users can save recipes they like to view later
 * Users can update list and delete saved recipes
-### 6. Comments (12/16/2020, 1 day)
-* Users can comment on different recipes
+### 6. Upload Recipes (12/16/2020, 2 days)
+* Users can create new recipes
+* User will be listed as author of that recipe
 ### 7. Production README (12/18/2020, 0.5 days)
 
 ### Bonus:
-* Upload Recipes
+* Comments
 * Tags
