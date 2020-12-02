@@ -2,12 +2,12 @@
 
 ## `users`
 
-| column name     | data type     | details  |
-| -------------   |:-------------:| -----:|
-| id              | right-aligned | $1600 |
-| username        | centered      |   $12 |
-| email           | are neat      |    $1 |
-| password_digest | right-aligned | $1600 |
-| session_token   | centered      |   $12 |
-| created_at      | are neat      |    $1 |
-| updated_at      | are neat      |    $1 |
+| column name       | data type | details                   |
+|-------------------|:---------:|---------------------------|
+| `id`              |  integer  | not null, primary key     |
+| `username`        |   string  | not null, indexed, unique |
+| `email`           |   string  | not null, indexed, unique |
+| `password_digest` |   string  | not null                  |
+| `session_token`   |   string  | not null, indexed, unique |
+| `created_at`      |  datetime | not null                  |
+| `updated_at`      |  datetime | not null                  |
