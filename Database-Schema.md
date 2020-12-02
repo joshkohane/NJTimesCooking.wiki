@@ -84,7 +84,7 @@
 | column name   | data type | details               |
 |---------------|:---------:|-----------------------|
 | `id`          |  integer  | not null, primary key |
-| `comment`     |    text   | not null              |
+| `comment`     |  string   | not null              |
 | `user_id`     |  integer  | not null, indexed     |
 | `recipe_id`   |  integer  | not null, indexed     |
 | `created_at`  |  datetime | not null              |
