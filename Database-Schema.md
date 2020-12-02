@@ -61,7 +61,7 @@
 * index on recipe_id
 * recipe_id references recipes
 
-## `saved`
+## `saves`
 
 | column name | data type | details                      |
 |-------------|:---------:|------------------------------|
