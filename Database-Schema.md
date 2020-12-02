@@ -65,9 +65,9 @@
 
 | column name | data type | details               |
 |-------------|:---------:|-----------------------|
-| id          |  integer  | not null, primary key |
-| recipe_id   |  integer  | not null, indexed     |
-| user_id     |  integer  | not null, indexed     |
+| `id`        |  integer  | not null, primary key |
+| `recipe_id` |  integer  | not null, indexed     |
+| `user_id`   |  integer  | not null, indexed     |
 | `created_at`|  datetime | not null              |
 | `updated_at`|  datetime | not null              |
 
@@ -86,7 +86,7 @@
 | `id`          |  integer  | not null, primary key |
 | `comment`     |    text   | not null              |
 | `user_id`     |  integer  | not null, indexed     |
-| recipe_id     |  integer  | not null, indexed     |
+| `recipe_id`   |  integer  | not null, indexed     |
 | `created_at`  |  datetime | not null              |
 | `updated_at`  |  datetime | not null              |
 
@@ -97,13 +97,13 @@
 
 ## `Tags`
 
-| column name | data type | details               |
-|-------------|:---------:|-----------------------|
-| id          |  integer  | not null, primary key |
-| tag         |   string  | not null              |
-| recipe_id   |  integer  | not null, indexed     |
-| `created_at`|  datetime | not null              |
-| `updated_at`|  datetime | not null              |
+| column name   | data type | details               |
+|---------------|:---------:|-----------------------|
+| `id`          |  integer  | not null, primary key |
+| `tag`         |   string  | not null              |
+| `recipe_id`   |  integer  | not null, indexed     |
+| `created_at`  |  datetime | not null              |
+| `updated_at`  |  datetime | not null              |
 
 * index on recipe_id
 * index on [:tag, :recipe_id], unique: true
