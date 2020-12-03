@@ -2,6 +2,8 @@
 
 * `/`
   * `Splash`
+  * `SuggestionsComponent`
+  * `PopularComponent`
 * `/login`
   * `SessionModal`
 * `/signup`
