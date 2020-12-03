@@ -3,9 +3,9 @@
 * `/`
   * `Splash`
 * `/login`
-  * `SessionForm`
+  * `SessionModal`
 * `/signup`
-  * `SessionForm`
+  * `SessionModal`
 * `/recipes/:recipeId`
   * `RecipeComponent`
   * `IngredientsIndex`
