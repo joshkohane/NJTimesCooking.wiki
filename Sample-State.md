@@ -106,9 +106,9 @@
         modal: true/false
     },
     errors: {
-        userErrors: [],
-        sessionErrors: [],
-        recipeErrors: []
+        sessionErrors: ["Invalid username/password"],
+        recipeErrors: ["Recipe does not exist"],
+        recipeFormErrors: ["Ingredients cannot be blank"]
     },
     session: { currentUser: 1 }
 }
