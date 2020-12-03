@@ -6,14 +6,12 @@
                 id: 1,
                 username: 'jersey_mike',
                 email: 'fromjerz@gmail.com',
-                sessionToken: 'asdfjk1308uaer',
                 imageUrl: 'thisisaurl.com'
             },
             2: {
                 id: 2,
                 username: 'jimmy_john',
                 email: 'lovesandwiches@gmail.com',
-                sessionToken: 'asdlkj2089u3t',
                 imageUrl: 'thisisaurl.com'
             }
         },
