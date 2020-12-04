@@ -12,9 +12,9 @@
 | `created_at`      |  datetime | not null                  |
 | `updated_at`      |  datetime | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `recipes`
 
@@ -29,9 +29,9 @@
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
-* index on title, unique: true
-* index on author_id
-* author_id references users
+* index on `title, unique: true`
+* index on `author_id`
+* `author_id` references `users`
 
 ## `ingredients`
 
@@ -44,8 +44,8 @@
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
-* index on recipe_id
-* recipe_id references recipes
+* index on `recipe_id`
+* `recipe_id` references `recipes`
 
 ## `directions`
 
@@ -58,8 +58,8 @@
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
-* index on recipe_id
-* recipe_id references recipes
+* index on `recipe_id`
+* `recipe_id` references `recipes`
 
 ## `saves`
 
@@ -72,10 +72,10 @@
 | `updated_at`|  datetime | not null                       |
 
 * joins table
-* index on recipe_id
-* index on user_id
-* recipe_id references recipes
-* user_id references users
+* index on `recipe_id`
+* index on `user_id`
+* `recipe_id` references `recipes`
+* `user_id` references `users`
 
 ## Bonus
 
