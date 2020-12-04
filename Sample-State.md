@@ -4,15 +4,17 @@
         users: {
             1: {
                 id: 1,
+                firstName: 'Mike',
+                lastName: 'Madsen',
                 username: 'jersey_mike',
-                email: 'fromjerz@gmail.com',
-                imageUrl: 'thisisaurl.com'
+                email: 'fromjerz@gmail.com'
             },
             2: {
                 id: 2,
+                firstName: 'Jim',
+                lastName: 'John',
                 username: 'jimmy_john',
-                email: 'lovesandwiches@gmail.com',
-                imageUrl: 'thisisaurl.com'
+                email: 'lovesandwiches@gmail.com'
             }
         },
         recipes: {
@@ -38,13 +40,15 @@
                 id: 1,
                 recipeId: 1,
                 amount: '300',
-                item: 'grams Whole wheat flour',
+                unit: 'grams'
+                item: 'Whole wheat flour',
             },
             2: {
                 id: 2,
                 recipeId: 2,
                 amount: '2',
-                item: 'cups Mozzarella Cheese',
+                unit: 'cups'
+                item: 'Mozzarella Cheese',
             }
         },
         directions: {
