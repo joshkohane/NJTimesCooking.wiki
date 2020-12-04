@@ -40,14 +40,14 @@
                 id: 1,
                 recipeId: 1,
                 amount: '300',
-                unit: 'grams'
+                unit: 'grams',
                 item: 'Whole wheat flour',
             },
             2: {
                 id: 2,
                 recipeId: 2,
                 amount: '2',
-                unit: 'cups'
+                unit: 'cups',
                 item: 'Mozzarella Cheese',
             }
         },
