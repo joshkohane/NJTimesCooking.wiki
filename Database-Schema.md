@@ -108,6 +108,6 @@
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
-* index on recipe_id
-* index on [:tag, :recipe_id], unique: true
-* recipe_id references recipes
+* index on `recipe_id`
+* index on `[:tag, :recipe_id], unique: true`
+* `recipe_id` references `recipes`
