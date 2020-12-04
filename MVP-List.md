@@ -12,7 +12,7 @@ NJTimes Cooking, a NYTimes Cooking clone, is a New Jersey themed recipe applicat
 ### 4. Recipe Page (12/11/2020, 2 days)
 * Logged in users can view recipes
 * Recipe page will display ingredients, directions, and description of a recipe
-### 5. Recipe Box (12/14/2020, 2 days)
+### 5. Recipe Box (12/14/2020, 2 days) -- CRUD
 * Users can save recipes they like to view later
 * Users can update list and delete saved recipes
 ### 6. Search (12/16/2020, 2 days)
