@@ -17,7 +17,7 @@ Home Page
 ### 5. Recipe Box (12/14/2020, 2 days) -- move to before search
 * Users can save recipes they like to view later
 * Users can update list and delete saved recipes
-### 6. Upload Recipes (12/16/2020, 2 days)
+### 6. Upload Recipes (12/16/2020, 2 days) -- move to bonus
 * Users can create new recipes
 * User will be listed as author of that recipe
 ### 7. Production README (12/18/2020, 0.5 days)
