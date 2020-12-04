@@ -24,4 +24,4 @@
 
 ## `saves`
 * `POST /api/recipes/:recipe_id/saves` - save a recipe
-* `DELETE /api/recipes/:recipe_id/saves/:id` - unsave a recipe
+* `DELETE /api/saves/:id` - unsave a recipe
