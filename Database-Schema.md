@@ -27,7 +27,7 @@
 | `yield`       |   string  | not null                        |
 | `time`        |   string  | not null                        |
 | `description` |    text   | not null                        |
-| `author_id`   |  integer  | not null, indexed, `foreign_key`|
+| `author_id`   |  integer  | not null, indexed, foreign_key  |
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
@@ -40,7 +40,7 @@
 | column name   | data type | details                         |
 |---------------|:---------:|---------------------------------|
 | `id`          |  integer  | not null, primary key           |
-| `recipe_id`   |  integer  | not null, indexed, `foreign_key`|
+| `recipe_id`   |  integer  | not null, indexed, foreign_key  |
 | `amount`      |   string  | not null                        |
 | `unit`        |   string  |                                 |
 | `item`        |   string  | not null                        |
@@ -55,7 +55,7 @@
 | column name   | data type | details                         |
 |---------------|:---------:|---------------------------------|
 | `id`          |  integer  | not null, primary key           |
-| `recipe_id`   |  integer  | not null, indexed, `foreign_key`|
+| `recipe_id`   |  integer  | not null, indexed, foreign_key  |
 | `step_number` |  integer  | not null                        |
 | `direction`   |    text   | not null                        |
 | `created_at`  |  datetime | not null                        |
@@ -69,8 +69,8 @@
 | column name | data type | details                        |
 |-------------|:---------:|--------------------------------|
 | `id`        |  integer  | not null, primary key          |
-| `recipe_id` |  integer  | not null, indexed, `foreign_id`|
-| `user_id`   |  integer  | not null, indexed, `foreign_id`|
+| `recipe_id` |  integer  | not null, indexed, foreign_id  |
+| `user_id`   |  integer  | not null, indexed, foreign_id  |
 | `created_at`|  datetime | not null                       |
 | `updated_at`|  datetime | not null                       |
 
@@ -88,8 +88,8 @@
 |---------------|:---------:|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
 | `comment`     |  string   | not null                       |
-| `user_id`     |  integer  | not null, indexed, `foreign_id`|
-| `recipe_id`   |  integer  | not null, indexed, `foreign_id`|
+| `user_id`     |  integer  | not null, indexed, foreign_id  |
+| `recipe_id`   |  integer  | not null, indexed, foreign_id  |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
@@ -104,7 +104,7 @@
 |---------------|:---------:|---------------------------------|
 | `id`          |  integer  | not null, primary key           |
 | `tag`         |   string  | not null                        |
-| `recipe_id`   |  integer  | not null, indexed, `foreign_key`|
+| `recipe_id`   |  integer  | not null, indexed, foreign_key  |
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
