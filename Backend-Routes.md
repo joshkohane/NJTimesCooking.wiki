@@ -20,8 +20,8 @@
 
 ## `comments`
 * `POST /api/comments` - user can comment on recipe
-* `DELETE /api/comments` - user can delete their own comment
+* `DELETE /api/comments/:id` - user can delete their own comment
 
 ## `saves`
 * `POST /api/recipes/:recipe_id/saves` - save a recipe
-* `DELETE /api/recipes/:recipe_id/saves` - unsave a recipe
+* `DELETE /api/recipes/:recipe_id/saves/:id` - unsave a recipe
