@@ -87,14 +87,14 @@
 |---------------|:---------:|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
 | `comment`     |  string   | not null                       |
-| `user_id`     |  integer  | not null, indexed, foreign_id  |
+| `author_id`     |  integer  | not null, indexed, foreign_id  |
 | `recipe_id`   |  integer  | not null, indexed, foreign_id  |
 | `created_at`  |  datetime | not null                       |
 | `updated_at`  |  datetime | not null                       |
 
 * index on `user_id`
 * index on `recipe_id`
-* `user_id` references `users`
+* `author_id` references `users`
 * `recipe_id` references `recipes`
 
 ## `tags`
