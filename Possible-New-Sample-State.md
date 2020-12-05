@@ -39,29 +39,48 @@
             1: { 
                 id: 1,
                 recipe_id: 1,
-                header: 'For the Dough'
-            }
-            2: {
-                id: 2
-                recipe_id: 1,
-                header: 'Ingredients'
-            },
-        ingredients: {
-             1. {
-                id: 1,
-                ingredientsListId: 1,
-                order: 1,
-                amount: '300',
-                unit: 'grams',
-                item: 'Whole wheat flour',
+                header: 'For the Dough',
+                ingredients: {
+                    1. {
+                        id: 1,
+                        order: 1,
+                        recipeListId: 1,
+                        amount: '300',
+                        unit: 'grams',
+                        item: 'Whole wheat flour',
+                    },
+                    2. {
+                        id: 2,
+                        order: 2,
+                        recipeListId: 1,
+                        amount: 1,
+                        unit: '',
+                        item: 'Egg'
+                    }
+                }
             },
             2: {
                 id: 2,
-                order: 3,
-                ingredientsListId: 2,
-                amount: '2',
-                unit: 'cups',
-                item: 'Mozzarella Cheese',
+                recipe_id: 1,
+                header: 'Ingredients',
+                ingredients: {
+                    3: {
+                        id: 3,
+                        order: 1,
+                        recipeListId: 2,
+                        amount: '2',
+                        unit: 'cups',
+                        item: 'Mozzarella Cheese',
+                    }
+                    4: {
+                        id: 4,
+                        order: 7,
+                        recipeListId: 2,
+                        amount: '16',
+                        unit: 'ounces',
+                        item: 'Lasagna noodles',
+                    }
+                }
             }
         },
         saves: {
