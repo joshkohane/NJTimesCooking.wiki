@@ -34,7 +34,7 @@
 * index on `author_id`
 * `author_id` references `users`
 
-## `ingredients_list`
+## `ingredient_lists`
 
 | column name   | data type | details                         |
 |---------------|:---------:|---------------------------------|
@@ -61,7 +61,7 @@
 | `updated_at`  |  datetime | not null                        |
 
 * index on `list_id`
-* `list_id` references `ingredients_list`
+* `list_id` references `ingredient_lists`
 
 ## `saves`
 
