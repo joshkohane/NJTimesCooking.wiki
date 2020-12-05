@@ -35,7 +35,7 @@
                 directions: ['Medium dice the onion, celery, and carrots.', 'Simmer the tomato sauce for 30 to 35 minutes']
             }
         },
-        ingredientsList: {
+        ingredientLists: {
             1: { 
                 id: 1,
                 recipe_id: 1,
