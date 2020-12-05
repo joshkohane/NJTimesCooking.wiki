@@ -118,6 +118,7 @@
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
+* joins table
 * index on `[:tag, :recipe_id], unique: true`
 * `recipe_id` references `recipes`
 * `tag_id` references `tags`
