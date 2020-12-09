@@ -42,6 +42,7 @@
 | `id`          |  integer  | not null, primary key           |
 | `recipe_id`   |  integer  | not null, indexed, foreign_key  |
 | `header`      |   string  | not null, default: 'Ingredients'|
+| `order`       |  integer  | not null                        |
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
 
