@@ -16,7 +16,7 @@
 * `GET /api/recipes/:id` - returns recipe
 * `POST /api/recipes` - creates a recipe
 * `PATCH /api/recipes/:id` - edit a recipe - only user can edit their own
-* `DELETE /api/recipes/:id` - remove a chirp - only user can remove their own
+* `DELETE /api/recipes/:id` - remove a recipe - only user can remove their own
 
 ## `comments`
 * `POST /api/comments` - user can comment on recipe
