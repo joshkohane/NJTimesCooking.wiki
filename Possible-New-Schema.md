@@ -55,7 +55,7 @@
 | `id`          |  integer  | not null, primary key           |
 | `list_id`     |  integer  | not null, indexed, foreign_key  |
 | `order`       |  integer  | not null                        |
-| `amount`      |   string  | not null                        |
+| `amount`      |   string  |                                 |
 | `unit`        |   string  |                                 |
 | `item`        |   string  | not null                        |
 | `created_at`  |  datetime | not null                        |
