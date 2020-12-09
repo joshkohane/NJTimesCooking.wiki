@@ -2,7 +2,7 @@ Welcome to the NJTimes Cooking wiki!
 
 # NJTimes Cooking Design Documents
 
-[NJTimesCooking](https://njtimescooking.herokuapp.com/)
+[NJTimesCooking Live](https://njtimescooking.herokuapp.com/)
 
 * [MVP List](https://github.com/joshkohane/NJTimesCooking/wiki/MVP-List)
 * [Database Schema](https://github.com/joshkohane/NJTimesCooking/wiki/Database-Schema)
