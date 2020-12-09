@@ -26,6 +26,7 @@
 | `time`        |   string  | not null                        |
 | `description` |    text   | not null                        |
 | `directions`  |   jsonb   | not null, default: []           |
+| `tip`         |   string  |                                 |
 | `author_id`   |  integer  | not null, indexed, foreign_key  |
 | `created_at`  |  datetime | not null                        |
 | `updated_at`  |  datetime | not null                        |
