@@ -19,7 +19,7 @@
 * `DELETE /api/recipes/:id` - remove a recipe - only user can remove their own
 
 ## `comments`
-* `POST /api/comments` - user can comment on recipe
+* `POST /api/recipes/:recipe_id/comments` - user can comment on recipe
 * `DELETE /api/comments/:id` - user can delete their own comment
 
 ## `saves`
